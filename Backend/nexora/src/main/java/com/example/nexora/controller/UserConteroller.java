@@ -21,7 +21,7 @@ public class UserConteroller {
     }
 
     @PostMapping("/register")
-    public ResponseEntity<String> reguser(@RequestBody UsersLogin user){
+    public ResponseEntity<?> reguser(@RequestBody UsersLogin user){
         return  service.regusers(user);
     }
 }

@@ -6,6 +6,8 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Service;
 
+import java.util.Map;
+
 @Service
 public class UserService {
 
@@ -22,11 +24,11 @@ public class UserService {
         }
     }
 
-    public ResponseEntity<String> regusers(UsersLogin user) {
+    public ResponseEntity<?> regusers(UsersLogin user) {
         UsersLogin user1=repo.findByEmail(user.getEmail());
         if (repo.findByEmail(user.getEmail())!=null){
             if (user1.getPassword()== user.getPassword()){
-                return ResponseEntity.ok("Register successfully!");
+                return ResponseEntity.ok(Map.of("email",user1.getEmail()));
             }
             else {
                 return ResponseEntity.badRequest().body("Password wrong!");
