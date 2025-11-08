@@ -1,0 +1,113 @@
+.cartdetails .details {
+  /* background: red; */
+  display: flex;
+  align-items: start;
+  padding: 20px;
+}
+.cartdetails .nav {
+  height: 80px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  font-size: 20px;
+}
+.cartdetails .nav span {
+  padding-left: 6px;
+  text-transform: capitalize;
+  letter-spacing: 1px;
+}
+.cartdetails .nav a {
+  text-decoration: none;
+  color: green;
+  /* background: red; */
+  padding: 10px;
+  border-radius: 10px;
+}
+.cartdetails .imgs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.cartdetails .mini {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 10px;
+}
+.cartdetails .mini-img {
+  height: 150px;
+  width: 150px;
+  border-radius: 5px;
+}
+.cartdetails .main-img {
+  height: 350px;
+  width: 600px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.cartdetails .contant {
+  padding: 20px;
+}
+.cartdetails .contant p {
+  font-size: 25px;
+  padding: 5px 0;
+}
+.cartdetails .rating {
+  padding: 10px 0;
+}
+.cartdetails .rating span {
+  padding-left: 5px;
+}
+.cartdetails .rating i {
+  color: orange;
+}
+.cartdetails .price {
+  font-size: 30px;
+  font-weight: bolder;
+  letter-spacing: 1px;
+  padding-bottom: 10px;
+}
+.cartdetails .rating .fa-regular {
+  color: gray;
+}
+.cartdetails .contant .name {
+  font-size: 35px;
+  font-weight: bolder;
+}
+.cartdetails button {
+  padding: 10px 15px;
+  height: 50px;
+  border-radius: 10px;
+  border: transparent;
+  font-size: 19px;
+  cursor: pointer;
+}
+.cartdetails .related {
+  margin: 20px;
+}
+.cartdetails .carts {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding-top: 20px;
+}
+.cartdetails .btn .quantity button {
+  height: 50px;
+  width: 50px;
+  font-size: 20px;
+  font-weight: bold;
+}
+.cartdetails .btn .quantity {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.cartdetails .btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}

@@ -1,0 +1,69 @@
+.signup,
+.signin {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+.signup .form,
+.signin .form {
+  height: 400px;
+  width: 450px;
+  border: 1px solid;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: column;
+  border-radius: 20px;
+  padding: 20px;
+}
+.signup .name {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+.signup .ipts,
+.signin .ipts {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 15px;
+  padding: 0 20px;
+  width: 100%;
+}
+.signup .ipt,
+.signin .ipt {
+  width: 100%;
+  padding: 5px 15px;
+  display: flex;
+  align-items: center;
+  border: 1px solid;
+  border-radius: 5px;
+  font-size: 20px;
+}
+.signup .ipt input,
+.signin .ipt input {
+  background: transparent;
+  outline: none;
+  padding: 10px;
+  font-size: 18px;
+  border: transparent;
+  width: 100%;
+}
+.signup .ipt input::placeholder,
+.signin .ipt input::placeholder {
+  text-transform: capitalize;
+  letter-spacing: 1px;
+}
+.signup button,
+.signin button {
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: transparent;
+  cursor: pointer;
+  font-size: 20px;
+}
+.signup .from .link,
+.signin .from .link {
+  font-size: 20px;
+}

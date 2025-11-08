@@ -10,6 +10,7 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 @RestController
+//@CrossOrigin(origins = "*")
 public class ProductController {
 
     @Autowired
@@ -21,6 +22,7 @@ public class ProductController {
     }
 
     @GetMapping("/pro/{id}")
+//    @CrossOrigin(origins = "*")
     public Products getproduct(@PathVariable int id){
         return service.getproduct(id);
     }
